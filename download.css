@@ -8,3 +8,5 @@
 @media(max-width:680px){.hero{grid-template-columns:1fr;gap:1.3rem;padding-top:1.65rem}.hero-art{grid-row:1;width:5.3rem;border-radius:22%;aspect-ratio:1}.hero-art img{width:80%}.desktop-break{display:none}.features,.guide{grid-template-columns:1fr}.features h2{margin-top:.35rem}}
 @media(max-width:380px){.download{width:100%;padding-inline:.55rem}.actions{gap:.65rem}.hero h1{font-size:2.65rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.download-offer{max-width:29rem;margin:0 0 1rem;padding:.75rem .95rem;border:1px solid var(--border);border-inline-start:3px solid var(--green);border-radius:13px;background:var(--panel);color:var(--soft);font-size:.92rem;line-height:1.45}.download-offer strong,.download-offer span{display:block}.download-offer strong{margin-bottom:.18rem;color:var(--green);font-size:1.1rem}.download-offer b{color:var(--text)}
