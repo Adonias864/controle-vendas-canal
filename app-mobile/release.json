@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.17","bytes":18582,"sha256":"f40c02ade6fc9fa7eb17a6dd3d6490e5f0deab446beafd6edd80782ea3ef550a","notes":["O extrato com histórico inclui parcelas quitadas e os valores já pagos das parcelas parciais. A opção só em aberto mostra apenas o que falta."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.18","bytes":18589,"sha256":"aaf333f170f5c3ed7814ae48af5e8bae575f25cac27a482445b358f0e0d48cb3","notes":["O topo do app mostra a versão da interface instalada."]}
