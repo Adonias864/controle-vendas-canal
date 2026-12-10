@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.20","bytes":21141,"sha256":"a9fb409a9e870cb5fcfaeefca64189b9ab570ab62d14f5c4d67a14548650ec6f","notes":["Personalize os valores das parcelas e complete a última com o saldo que falta.","Cancele uma venda sem apagar os pagamentos ou o histórico."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.21","bytes":21191,"sha256":"584f7d65a8b3b9e1f25d6305c20b81b0425cbcd0cb72f0f0fc95a2da738c8f71","notes":["O nome do produto aparece maior e em negrito na ficha do cliente e ao registrar pagamento."]}
