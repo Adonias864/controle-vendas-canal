@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.29","bytes":27142,"sha256":"8147cf76d79c270963d0c7db2aa6c4ca7051b58050ea8401d247a64776a1886d","notes":["Assinatura por Pix em fase de teste, com adesão opcional.","Conta vencida mantém acesso aos extratos e ao histórico."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.30","bytes":27357,"sha256":"f5410bdf660d6c7075417309af08336f1dba48e39340fde5f8a93f804a48866a","notes":["No Pix, informe só o nome do pagador. A confirmação continua manual."]}
