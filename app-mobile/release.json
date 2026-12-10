@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.18","bytes":18589,"sha256":"aaf333f170f5c3ed7814ae48af5e8bae575f25cac27a482445b358f0e0d48cb3","notes":["O topo do app mostra a versão da interface instalada."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.19","bytes":19320,"sha256":"9130ba99054c66a7e8a191b4fc199c5aa4b42783470fd3a4f4521cc313fc1b24","notes":["O preço, a entrada e os pagamentos são formatados em reais enquanto você digita."]}
