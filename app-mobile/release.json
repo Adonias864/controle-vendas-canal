@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.31","bytes":27664,"sha256":"b4ce13c9f7bbdc44a9a8fa97d8b9e65bc41afbd3c66f8e19f1012d71b57a85f1","notes":["Novas contas começam automaticamente com 7 dias grátis ao entrar com Google.","Renovação manual por Pix: R$ 9,90 por 30 dias."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.32","bytes":28219,"sha256":"59a311db86d5512430ad5ff5d5895c6fd5aa37fb7276d7335dad943dce103a25","notes":["Aviso e contador de pagamentos Pix para o administrador, dentro do app."]}
