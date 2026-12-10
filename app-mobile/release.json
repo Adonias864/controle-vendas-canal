@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.21","bytes":21191,"sha256":"584f7d65a8b3b9e1f25d6305c20b81b0425cbcd0cb72f0f0fc95a2da738c8f71","notes":["O nome do produto aparece maior e em negrito na ficha do cliente e ao registrar pagamento."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.22","bytes":21455,"sha256":"8e2f41ff265de1ce5ece5e8797c7e1e9f10ae4196abec5935cb78a80b0a16e45","notes":["Toque no nome de uma compra para abrir ou recolher seus detalhes na ficha do cliente."]}
