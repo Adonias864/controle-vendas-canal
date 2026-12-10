@@ -1,1 +1,1 @@
-{"schema": 2, "product": "com.sublimart.vendas.mobile", "version": "1.0.10", "bytes": 15282, "sha256": "615af1dc8defb058e5b80086722ad04f1410cccaf53edc122a89019403a65f79", "notes": ["Ficha e parcelas disponíveis."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.14","bytes":17424,"sha256":"1dd93d30e72ab40a4a6f20197ec18ccfe6f583ab66dc7ece4a35ab73ae35c9fb","notes":["Resumo de crédito já aberto na tela inicial, com cinco indicadores e o nome do mês atual.","Ícone do caderno no lugar das letras CV dentro do app."]}
