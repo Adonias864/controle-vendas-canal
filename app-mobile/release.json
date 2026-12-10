@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.19","bytes":19320,"sha256":"9130ba99054c66a7e8a191b4fc199c5aa4b42783470fd3a4f4521cc313fc1b24","notes":["O preço, a entrada e os pagamentos são formatados em reais enquanto você digita."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.20","bytes":21141,"sha256":"a9fb409a9e870cb5fcfaeefca64189b9ab570ab62d14f5c4d67a14548650ec6f","notes":["Personalize os valores das parcelas e complete a última com o saldo que falta.","Cancele uma venda sem apagar os pagamentos ou o histórico."]}
