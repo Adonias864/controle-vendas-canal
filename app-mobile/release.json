@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.25","bytes":24302,"sha256":"e43e6e35d045cc508f236b44da192920fba6597456c44cbe38e6b53058ce9639","notes":["Exclua definitivamente o cliente e todas as compras e pagamentos dele, com confirmação.","O aviso de atualização abre em um pop-up ao iniciar o app, sem ficar na tela inicial."]}
+{"schema":2,"product":"com.sublimart.vendas.mobile","version":"1.0.26","bytes":24382,"sha256":"3d653fd699307bee3e6ddcdedde90ea320a454434134e850ae70f283a4518a47","notes":["O rodapé agora mostra os créditos de criação do app."]}
