@@ -1,1 +1,1 @@
-{"schema":2,"product":"com.sublimart.vendas.app","version":"1.0.8","bytes":14845,"sha256":"dd14ebebdf7d4a65b9c102427102e96c7ca0c022bcad1cd8c69e97a2df00bfe1","notes":["Agora a busca encontra nomes mesmo sem acentos e telefones mesmo sem pontuação."]}
+{"schema":2,"product":"com.sublimart.vendas.app","version":"1.0.9","bytes":15083,"sha256":"c2934b28ab78c3f0414bffa96fed15e204787b3914a0e40263300b4df391ff85","notes":["O extrato só mostra valores pagos e faltantes quando já existe pagamento."]}
